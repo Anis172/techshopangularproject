@@ -1,0 +1,11 @@
+<div class="grid-container">
+  @for (provider of providerservice.providers(); track provider.id) {
+    <div class="card">
+      <div>
+        <h2>{{provider.name}}</h2>
+        <p>{{provider.website}}</p>
+      </div>
+      <a [routerLink]="['/providers', provider.id]">Detalle Provider</a>
+    </div>
+  }
+</div>

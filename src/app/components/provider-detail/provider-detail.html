@@ -1,0 +1,20 @@
+<h1>Provider Detail</h1>
+
+<div class="detail-container">
+  @if (provider()){
+    <h3>Name: {{provider()?.name}}</h3>
+    <p>Website: {{provider()?.website}}</p>
+  } @else {
+    <span class="error-msg">This provider doesn't exist for the moment</span>
+  }
+</div>
+
+<div class="phone-list">
+  @for (phone of getPhones(); track phone.id){
+    <div class="phone-item">
+      <h3>{{phone.name}}</h3>
+      <span class="phone-price">${{phone.price}}</span>
+      <p class="phone-desc">{{phone.description}}</p>
+    </div>
+  }
+</div>

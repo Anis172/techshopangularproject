@@ -1,0 +1,5 @@
+[
+  {"id": 1, "name": "Apple", "website": "https://apple.com", "country": "USA"},
+  {"id": 2, "name": "Samsung", "website": "https://samsung.com", "country": "South Korea"},
+  {"id": 3, "name": "Google", "website": "https://google.com", "country": "USA"}
+]

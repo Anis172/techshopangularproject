@@ -1,0 +1,9 @@
+<div class="phones-grid">
+  @for (phone of phoneservice.phones(); track phone.id) {
+    <div class="phone-card">
+      <h2>{{phone.name}}</h2>
+      <p>{{phone.description}}</p>
+    </div>
+  }
+</div>
+
