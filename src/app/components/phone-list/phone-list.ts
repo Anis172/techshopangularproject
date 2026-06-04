@@ -4,7 +4,7 @@ import {PhoneModel} from '../../models/phone.model';
 import {Phone} from '../../services/phone';
 import {ProviderModel} from '../../models/provider.model';
 import {Provider} from '../../services/provider';
-
+import {CarritoService} from '../../services/carrito.service';
 
 
 @Component({
@@ -16,6 +16,8 @@ import {Provider} from '../../services/provider';
 })
 export class PhoneList {
   public  phoneservice=inject(Phone);
+  public carritoservice=inject(CarritoService);
+
 
 
 

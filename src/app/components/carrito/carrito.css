@@ -1,0 +1,44 @@
+.phones-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-family: system-ui, sans-serif;
+}
+.boton{
+  border:1px #53539f;
+  background-color: #063253;
+  border-radius: 15px;
+  padding:12px 15px;
+  text-align: center;
+  color: white;
+
+}
+.boton:hover{
+  background-color: #2980b9;
+  transition-duration: 0.7s;
+}
+
+.phone-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.phone-card h2 {
+  margin: 0 0 8px 0;
+  font-size: 1.25rem;
+  color: #1a202c;
+}
+
+.phone-card p {
+  margin: 0;
+  color: #4a5568;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+.text-design{
+  color: #8429b9;
+}

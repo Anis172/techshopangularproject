@@ -26,3 +26,16 @@
   font-size: 0.9rem;
   line-height: 1.4;
 }
+.boton{
+  border:1px #53539f;
+  background-color: #063253;
+  border-radius: 15px;
+  padding:12px 15px;
+  text-align: center;
+  color: white;
+
+}
+.boton:hover{
+  background-color: #2980b9;
+   transition-duration: 0.7s;
+}

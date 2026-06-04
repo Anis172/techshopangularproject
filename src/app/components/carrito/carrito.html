@@ -1,0 +1,13 @@
+
+<div class="phones-grid" >
+  @for (phone of carritoService.carrito();track phone){
+  <div class="phone-card">
+    <h2>Name:{{phone.phone.name}}</h2>
+    <p>description:{{phone.phone.description}}</p>
+    <p>cantidad:{{phone.cantidad}}</p>
+     <button class="boton" (click)="carritoService.eliminarProducto(phone)">eliminate phone</button>
+  </div>
+  }
+
+</div>
+<div class="text-design">total precio: {{carritoService.totalprice().toFixed(2)}}</div>

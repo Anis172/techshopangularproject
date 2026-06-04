@@ -1,0 +1,12 @@
+.boton{
+  border:1px #53539f;
+  border-radius: 15px;
+  width: 32px;
+  height: 41px;
+  padding: 4px;
+  text-align: center;
+
+}
+.boton:hover{
+  background-color: #2980b9;
+}
